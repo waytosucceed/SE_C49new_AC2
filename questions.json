@@ -1,0 +1,92 @@
+[
+  {
+    "questionNo": "Q1",
+    "question": "Consider the following:<br> Ears, Eyes and Humans.<br> Which Venn diagram correctly shows their relationship?",
+    "options": ["./optionImg/1.png", "./optionImg/2.png", "./optionImg/3.png", "./optionImg/4.png"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q2",
+    "question": "Which figure best represents the relationship between Movies, Thrill Movies, and Comedy Movies?",
+    "options": ["./optionImg/1.png", "./optionImg/2.png", "./optionImg/3.png", "./optionImg/4.png"],
+    "correct": 3
+  },
+  {
+    "questionNo": "Q3",
+    "question": "What is the best way to show the relationship between Boys, Sisters, and Students?",
+    "options": ["./optionImg/5.png", "./optionImg/6.png", "./optionImg/7.png", "./optionImg/8.png"],
+    "correct": 3
+  },
+  {
+    "questionNo": "Q4",
+    "question": "What is the best way to show the relationship between the Moon, Stars, and Sun?",
+    "options": ["./optionImg/9.png", "./optionImg/10.png", "./optionImg/11.png", "./optionImg/12.png"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q5",
+    "question": "What is the best way to show the relationship between Country, City, and Village?",
+    "options": ["./optionImg/13.png", "./optionImg/14.png", "./optionImg/15.png", "./optionImg/16.png"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q6",
+    "question": "Which numbers are present in only 1 geometric shape?<br><img width='40%' src='./assests/images/1.png'>",
+    "options": ["1, 4, 6, 7", "1, 3, 6, 7", "4, 6, 7, 8", "1, 4, 6, 8"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q7",
+    "question": "If you visit the ocean, you may find dolphins, sharks, and turtles. Which Venn diagram best represents the relationship between Dolphins, Sharks, and Turtles?",
+    "options": ["./optionImg/17.png", "./optionImg/18.png", "./optionImg/19.png", "./optionImg/20.png"],
+    "correct": 3
+  },
+  {
+    "questionNo": "Q8",
+    "question": "We have three things:<br> Lily, Flower, Pebble.<br> Which figure best represents their relationship?",
+    "options": ["./optionImg/21.png", "./optionImg/22.png", "./optionImg/23.png", "./optionImg/24.png"],
+    "correct": 3
+  },
+  {
+    "questionNo": "Q9",
+    "question": "In the given Venn diagram, you have Copper, Bottles, and Caps.<br><img width='40%' src='./assests/images/2.png'><br> Which letter represents copper bottles that also have caps?",
+    "options": ["B", "C", "F", "E"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q10",
+    "question": "Consider the following:<ul style='text-align:start'><li>Insects</li><li> Butterfly</li><li> Honeybee</li><li> Housefly</li></ul> Which Venn diagram correctly shows their relationship?",
+    "options": ["./optionImg/25.png", "./optionImg/26.png", "./optionImg/27.png", "./optionImg/28.png"],
+    "correct": 3
+  },
+  {
+    "questionNo": "Q11",
+    "question": "<img width='40%' src='./assests/images/3.png'><br>Which section of the diagram represents people who are both players and scientists but not artists?",
+    "options": ["D + C", "C", "D + E", "D"],
+    "correct": 3
+  },
+  {
+    "questionNo": "Q12",
+    "question": "In the given figure: Circle represents Boys, Triangle represents People who Play Sports, Rectangle represents Rural Residents.<br><img width='40%' src='./assests/images/4.png'><br> Which part of the diagram represents people who are both rural and boys but also do sports?",
+    "options": ["C", "E", "D", "B"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q13",
+    "question": "A survey was conducted among school children, and the results are displayed in the Venn diagram below.<br><img width='40%' src='./assests/images/5.png'><br> Which region represents School Children who are also Artists but not Singers?",
+    "options": ["A", "D", "F", "E"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q14",
+    "question": "<div style='display:flex'><div style='width:50%'>A group of students was surveyed based on their Athletic Ability, Discipline, and Gender (Boys and Girls).<br> Which number represents girls who are both athletic and disciplined?</div><div style=' width:50%'><img width='95%' src='./assests/images/6.png'></div></div>",
+    "options": ["1", "3", "6", "10"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q15",
+    "question": "<div style='display:flex'><div style='width:55%'>A government study analyzed people based on their background.<br> Square = Males, Rectangle = Educated Individuals, Diamond = Urban Residents, Circle = Civil Servants.<br>Which number in the diagram represents males who are Educated, Urban, and Civil Servants?</div><div style=' width:45%'><img width='90%' src='./assests/images/7.png'></div></div>",
+    "options": ["0", "10", "5", "There is no such number"],
+    "correct": 3
+  }
+]
